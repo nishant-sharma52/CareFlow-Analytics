@@ -83,3 +83,10 @@ This will generate a `dist/` folder containing the optimized frontend code.
 ## License
 
 Private/Proprietary. All rights reserved.
+## Team
+
+This was a team project built by:
+- Shikhar Awasthi
+- Nishant Sharma
+- Arpit Bhandari
+- Tushar Singh Dhami
